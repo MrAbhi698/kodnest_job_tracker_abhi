@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KodNest Job Tracker</title>
+</head>
+
+<body>
+  <header class="top-nav">
+    <div class="project-name">KodNest Tracker</div>
+
+    <nav>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/dashboard" data-link>Dashboard</a></li>
+        <li><a href="/saved" data-link>Saved</a></li>
+        <li><a href="/digest" data-link>Digest</a></li>
+        <li><a href="/settings" data-link>Settings</a></li>
+        <li><a href="/jt/07-test" data-link>Test</a></li>
+        <li><a href="/jt/proof" data-link>Proof</a></li>
+        <li><a href="/jt/08-ship" data-link>Ship</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="app-container">
+    <!-- Route content will be injected here -->
+  </div>
+
+  <div class="modal-overlay" id="job-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="proof-footer">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center;">
+      <div class="muted" style="font-size: 0.875rem;">
+        &copy; 2026 KodNest Premium Build System
+      </div>
+      <div class="muted" style="font-size: 0.875rem;">
+        Calm • Intentional • Coherent
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
